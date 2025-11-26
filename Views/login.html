@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login – Smart Service Management</title>
+  <link rel="stylesheet" href="/css/login.css">
+</head>
+
+<body>
+
+  <!-- Animated Background -->
+  <div class="bg"></div>
+  <div class="bg-overlay"></div>
+
+  <!-- Login Card -->
+  <div class="login-container">
+    <h2>Welcome Back</h2>
+    <p class="subtitle">Sign in to continue</p>
+
+    <form action="/login" method="POST" autocomplete="off">
+      <label>Email</label>
+      <input type="email" name="email" placeholder="Enter email" required>
+
+      <label>Password</label>
+      <input type="password" name="password" placeholder="Enter password" required>
+
+      <button type="submit" class="btn">Login</button>
+
+      <p class="signup">
+        Don't have an account? <a href="/register">Create one</a>
+      </p>
+    </form>
+  </div>
+
+</body>
+</html>

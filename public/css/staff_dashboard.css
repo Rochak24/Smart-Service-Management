@@ -1,0 +1,117 @@
+/* GLOBAL RESET */
+body {
+  margin: 0;
+  font-family: Carlito, sans-serif;
+  background: #F7F7F2;
+}
+
+/* GLOBAL NAVBAR (same as homepage) */
+.navbar {
+  width: 100%;
+  padding: 20px 60px;
+  background: rgba(255, 255, 255, 0.95);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #d8d8d8;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.logo-text {
+  font-family: "Crimson Pro", serif;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+
+.nav-links a {
+  margin-left: 20px;
+  font-size: 20px;
+  text-decoration: none;
+  color: #333;
+}
+
+/* MAIN CONTAINER */
+.content {
+  width: 80%;
+  margin: 40px auto;
+}
+
+.page-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+/* CARD WRAPPER */
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: #444;
+  border-left: 6px solid #C8CF61;
+  padding-left: 12px;
+}
+
+/* FILTER AREA */
+.filter-box {
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+.filter-box select {
+  padding: 6px 10px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* TABLE STYLING */
+.styled-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 17px;
+}
+
+.styled-table thead {
+  background: #C8CF61;
+  color: #000;
+}
+
+.styled-table th, .styled-table td {
+  padding: 14px;
+  border-bottom: 1px solid #e3e3e3;
+}
+
+.styled-table tbody tr:hover {
+  background: #f3f3e0;
+  transition: 0.3s;
+}
+
+/* ACTION BUTTONS */
+button {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  margin-right: 6px;
+}
+
+button[data-status="In Progress"] {
+  background: #d5e6ff;
+}
+
+button[data-status="Resolved"] {
+  background: #d5ffd5;
+}

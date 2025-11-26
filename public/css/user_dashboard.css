@@ -1,0 +1,121 @@
+/* GLOBAL STYLES */
+body {
+  margin: 0;
+  font-family: "Carlito", sans-serif;
+  background: #f4f4ef;     /* soft off-white like homepage */
+  color: #333;
+}
+
+/* NAVBAR — MATCH HOMEPAGE */
+.navbar {
+  width: 100%;
+  padding: 18px 60px;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(6px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  border-bottom: 1px solid #d8d8d8;
+}
+
+.logo-text {
+  font-family: "Crimson Pro", serif;
+  font-size: 26px;
+  letter-spacing: 4px;
+  font-weight: bold;
+}
+
+.nav-links a {
+  margin-left: 25px;
+  font-size: 19px;
+  color: #363636;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #7c7c3a; /* muted gold */
+}
+
+.logout {
+  font-weight: bold;
+  color: #7c3a3a;
+}
+
+/* MAIN CONTAINER */
+.content-area {
+  width: 75%;
+  margin: 50px auto;
+  text-align: left;
+}
+
+/* PAGE TITLE */
+h1 {
+  font-family: "Crimson Pro", serif;
+  font-size: 36px;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+/* GOLD UNDERLINE (matches homepage) */
+h1::after {
+  content: "";
+  display: block;
+  width: 140px;
+  height: 4px;
+  background: #d8d4a3;
+  margin-top: 6px;
+  border-radius: 2px;
+}
+
+/* CARD */
+.card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+  margin-top: 25px;
+}
+
+/* TABLE */
+.styled-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 17px;
+}
+
+.styled-table thead tr {
+  background: #ecebdc; /* soft gold/grey */
+  color: #333;
+}
+
+.styled-table th, 
+.styled-table td {
+  padding: 14px 18px;
+  border-bottom: 1px solid #ddd;
+}
+
+.styled-table tr:hover {
+  background: #f8f8f3;
+  transition: 0.25s;
+}
+
+.loading {
+  text-align: center;
+  font-style: italic;
+  padding: 20px;
+}
+
+/* MOBILE */
+@media (max-width: 800px) {
+  .content-area {
+    width: 94%;
+  }
+
+  .navbar {
+    padding: 18px 20px;
+  }
+}

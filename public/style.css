@@ -1,0 +1,151 @@
+/* GENERAL */
+body {
+    margin: 0;
+    font-family: "Carlito", Arial, sans-serif;
+    background: #FFFDF8;
+}
+
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    padding: 12px 64px;
+    background: white;
+    border-bottom: 1px solid #d7d7d7;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.square {
+    width: 20px;
+    height: 20px;
+}
+
+.red { background: #7C0632; }
+.yellow { background: #CDD430; }
+
+.brand-title {
+    margin-left: 14px;
+    font-family: "Crimson Pro", serif;
+    font-size: 25px;
+    font-weight: 600;
+    letter-spacing: 6px;
+    line-height: 1.2;
+}
+
+.nav-links a {
+    margin-left: 15px;
+    font-family: "Crimson Pro", serif;
+    font-weight: 600;
+    font-size: 22px;
+    text-decoration: none;
+    color: black;
+}
+
+.login-btn {
+    background: #F2F6DC;
+    padding: 10px 20px;
+    border-radius: 15px;
+    font-weight: bold;
+    color: #444106;
+    font-size: 22px;
+    text-decoration: none;
+}
+
+/* HERO SECTION */
+.hero {
+    position: relative;
+    height: 92vh;
+    background: url('/hero-bg.jpg') center/cover no-repeat;
+}
+
+/* Dark overlay */
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(60, 75, 92, 0.52);
+}
+
+.hero-content {
+    position: absolute;
+    top: 25%;
+    left: 12%;
+    color: white;
+}
+
+.welcome {
+    font-family: "Emblema One";
+    font-size: 160px;
+    color: #CDD430;
+    margin: 0;
+    line-height: 120px;
+}
+
+.main-title {
+    font-family: "Cormorant SC", serif;
+    font-size: 115px;
+    color: #F2F6DC;
+    margin-top: 30px;
+}
+
+.subtitle {
+    font-size: 32px;
+    margin-top: 20px;
+    width: 70%;
+    font-weight: 600;
+}
+
+.learn-btn {
+    display: inline-block;
+    margin-top: 40px;
+    background: #F2F6DC;
+    color: #444106;
+    padding: 12px 40px;
+    border-radius: 15px;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* DOTS */
+.dot-indicators {
+    position: absolute;
+    bottom: 60px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 16px;
+}
+
+.dot {
+    width: 15px;
+    height: 15px;
+    background: #D9D9D9;
+    border-radius: 50%;
+}
+
+.dot.active {
+    background: #CDD430;
+}
+
+/* FOOTER LINKS */
+.bottom-links {
+    position: absolute;
+    bottom: 40px;
+    right: 80px;
+    display: flex;
+    gap: 22px;
+}
+
+.bottom-links a {
+    color: #CDD430;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}

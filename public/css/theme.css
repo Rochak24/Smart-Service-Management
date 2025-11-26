@@ -1,0 +1,174 @@
+/* ------------------------------
+     DARK THEME GLOBAL RESET
+--------------------------------*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background: #0e0e0e;
+  color: #e5e5e5;
+  overflow-x: hidden;
+}
+
+/* ------------------------------
+          NAVIGATION BAR
+--------------------------------*/
+.navbar {
+  width: 100%;
+  padding: 18px 60px;
+  background: rgba(20, 20, 20, 0.95);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  border-bottom: 1px solid #2a2a2a;
+  z-index: 50;
+}
+
+.logo-text {
+  color: #ffffff;
+  font-size: 26px;
+  letter-spacing: 3px;
+  font-weight: 600;
+}
+
+.nav-links a {
+  margin-left: 25px;
+  text-decoration: none;
+  font-size: 18px;
+  color: #dcdcdc;
+  transition: 0.2s;
+}
+
+.nav-links a:hover {
+  color: #8ab4ff;
+}
+
+/* ------------------------------
+          PAGE HEADINGS
+--------------------------------*/
+.page-title {
+  font-size: 34px;
+  font-weight: 700;
+  margin: 40px 0 20px 0;
+  text-align: center;
+  color: #ffffff;
+}
+
+/* ------------------------------
+            CARD UI
+--------------------------------*/
+.card {
+  background: #1a1a1a;
+  padding: 25px;
+  border-radius: 12px;
+  width: 90%;
+  margin: 20px auto;
+  box-shadow: 0 0 10px #000;
+  border: 1px solid #2f2f2f;
+}
+
+/* ------------------------------
+            BUTTONS
+--------------------------------*/
+.btn {
+  padding: 10px 20px;
+  border-radius: 8px;
+  background: #2d65ff;
+  color: white;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  background: #1f4cd1;
+}
+
+/* Secondary button */
+.btn-secondary {
+  background: #333;
+  color: #ddd;
+}
+
+.btn-secondary:hover {
+  background: #444;
+}
+
+/* ------------------------------
+            TABLES
+--------------------------------*/
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th {
+  background: #222;
+  padding: 15px;
+  color: #8ab4ff;
+  font-size: 16px;
+  border-bottom: 1px solid #333;
+}
+
+td {
+  padding: 14px;
+  border-bottom: 1px solid #2a2a2a;
+}
+
+tr:hover {
+  background: #131313;
+}
+
+/* ------------------------------
+         FORM ELEMENTS
+--------------------------------*/
+input, select, textarea {
+  width: 100%;
+  padding: 12px;
+  background: #111;
+  border: 1px solid #333;
+  border-radius: 8px;
+  color: #e5e5e5;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #2d65ff;
+  outline: none;
+}
+
+/* ------------------------------
+         ERROR MESSAGE
+--------------------------------*/
+.error-box {
+  background: #2b0000;
+  border-left: 4px solid #ff4d4d;
+  padding: 20px;
+  margin: 20px auto;
+  width: 80%;
+  border-radius: 6px;
+  color: #ff9999;
+  text-align: center;
+}
+
+/* ------------------------------
+          SUCCESS MESSAGE
+--------------------------------*/
+.success-box {
+  background: #002b00;
+  border-left: 4px solid #33cc33;
+  padding: 20px;
+  margin: 20px auto;
+  width: 80%;
+  border-radius: 6px;
+  color: #88ff88;
+  text-align: center;
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Submit Request – Smart Service System</title>
+  <link rel="stylesheet" href="/css/request.css">
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="bg-overlay"></div>
+
+  <header class="navbar">
+    <div class="logo-text">SMART SERVICE MANAGEMENT SYSTEM</div>
+    <nav class="nav-links">
+      <a href="/user/dashboard">Dashboard</a>
+      <a href="/logout">Logout</a>
+    </nav>
+  </header>
+
+  <div class="request-card">
+    <h1>Submit New Service Request</h1>
+    <p class="subtitle">Please fill out the form below to submit your request.</p>
+
+    <form action="/request/new" method="POST" class="form-area">
+      <label>Request Title</label>
+      <input type="text" name="title" required>
+
+      <label>Category</label>
+      <select name="category" required>
+        <option value="">Select category</option>
+        <option>Network Issue</option>
+        <option>Hardware Repair</option>
+        <option>Software Problem</option>
+        <option>Account Access</option>
+        <option>Other</option>
+      </select>
+
+      <label>Description</label>
+      <textarea name="description" rows="4" required></textarea>
+
+      <label>Priority</label>
+      <select name="priority" required>
+        <option value="">Select priority</option>
+        <option>Low</option>
+        <option>Medium</option>
+        <option>High</option>
+      </select>
+
+      <label>Location</label>
+      <input type="text" name="location" placeholder="Building / Room number" required>
+
+      <button type="submit" class="btn-primary">Submit Request</button>
+    </form>
+  </div>
+</body>
+</html>

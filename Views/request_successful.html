@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Request Submitted</title>
+  <link rel="stylesheet" href="/css/request.css">
+</head>
+<body>
+  <div class="request-card">
+    <h1>Request Submitted Successfully!</h1>
+    <p>Your confirmation code is:</p>
+    <h2 id="confirm-code">Loading...</h2>
+
+    <a href="/user/dashboard" class="btn-primary">Go to Dashboard</a>
+  </div>
+
+  <script>
+    fetch("/api/last-confirmation")
+      .then(res => res.json())
+      .then(data => {
+        document.getElementById("confirm-code").textContent =
+          data.code || "N/A";
+      });
+  </script>
+</body>
+</html>

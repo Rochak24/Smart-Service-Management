@@ -1,0 +1,128 @@
+/* PAGE BASICS */
+body {
+    margin: 0;
+    font-family: Carlito, sans-serif;
+    background: #FFFDF8;
+}
+
+/* BACKGROUND IMAGE */
+.bg {
+    width: 100%;
+    height: 100vh;
+    position: absolute;
+    top: 80px;
+    background: url("https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1920&q=80")
+        center/cover no-repeat;
+}
+
+.bg-overlay {
+    width: 100%;
+    height: 100vh;
+    position: absolute;
+    top: 80px;
+    background: rgba(60, 74, 92, 0.52);
+}
+
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    background: white;
+    border-bottom: 1px solid #D7D7D7;
+    padding: 12px 64px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    top: 0;
+}
+
+.logo-block {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.sq {
+    width: 20px; height: 20px;
+}
+.sq1 { background: #7C0632; }
+.sq2 { background: #CDD430; }
+
+.logo-text {
+    font-family: "Crimson Pro", serif;
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: 6px;
+}
+
+.nav-links a {
+    font-size: 22px;
+    font-family: Crimson Pro, serif;
+    margin-left: 18px;
+    text-decoration: none;
+    color: black;
+    cursor: pointer;
+}
+
+/* REQUEST CARD */
+.request-card {
+    width: 700px;
+    background: #DABABF;
+    opacity: 0.92;
+    border-radius: 22px;
+    position: absolute;
+    left: 50%;
+    top: 55%;
+    transform: translate(-50%, -50%);
+    padding: 40px;
+    text-align: center;
+}
+
+.request-card h1 {
+    font-size: 42px;
+    font-weight: 700;
+}
+
+.subtitle {
+    margin-top: -10px;
+    margin-bottom: 25px;
+    font-size: 18px;
+}
+
+/* FORM STYLING */
+.form-area {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    text-align: left;
+}
+
+.form-area input,
+.form-area select,
+.form-area textarea {
+    width: 100%;
+    background: #EEE;
+    border: none;
+    height: 40px;
+    padding-left: 10px;
+    border-radius: 6px;
+    font-size: 18px;
+}
+
+textarea {
+    height: auto;
+    padding-top: 10px;
+}
+
+/* BUTTON */
+.btn-primary {
+    margin-top: 10px;
+    width: 100%;
+    height: 55px;
+    border-radius: 14px;
+    background: #F2F6DC;
+    font-size: 20px;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+}

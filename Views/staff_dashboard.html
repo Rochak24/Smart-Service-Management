@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Staff Dashboard – Smart Service</title>
+  <link rel="stylesheet" href="/css/staff_dashboard.css">
+</head>
+
+<body>
+
+  <!-- GLOBAL NAVBAR (same as homepage) -->
+  <header class="navbar">
+    <div class="logo-text">SMART SERVICE MANAGEMENT SYSTEM</div>
+    <nav class="nav-links">
+      <a href="/">Home</a>
+      <a href="/logout">Logout</a>
+    </nav>
+  </header>
+
+  <main class="content">
+    <h1 class="page-title">Staff Dashboard</h1>
+
+    <section class="card">
+      <h2>All Service Requests</h2>
+      <div class="filter-box">
+        <label>Filter by status:</label>
+        <select id="statusFilter">
+          <option>All</option>
+          <option>Pending</option>
+          <option>In Progress</option>
+          <option>Resolved</option>
+        </select>
+      </div>
+
+      <table class="styled-table">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Title</th>
+            <th>User</th>
+            <th>Priority</th>
+            <th>Status</th>
+            <th>Created</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="staffRequestsBody">
+          <tr><td colspan="7">Loading...</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="/js/staff.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Manager Dashboard – Smart Service</title>
+  <link rel="stylesheet" href="/css/manager_dashboard.css">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Carlito&family=Crimson+Pro:wght@600&display=swap" rel="stylesheet">
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header class="navbar">
+      <div class="logo-text">SMART SERVICE MANAGEMENT SYSTEM</div>
+
+      <nav class="nav-links">
+          <a href="/">Home</a>
+          <a href="/logout" class="logout">Logout</a>
+      </nav>
+  </header>
+
+  <!-- Main Container -->
+  <main class="container">
+
+    <h1 class="title">Manager Dashboard</h1>
+    <p class="subtitle">System Overview & Reports</p>
+
+    <!-- METRIC CARDS -->
+    <section class="metrics">
+      <div class="card">
+        <h3>Total Requests</h3>
+        <p id="totalRequests">0</p>
+      </div>
+
+      <div class="card">
+        <h3>Pending</h3>
+        <p id="pendingRequests">0</p>
+      </div>
+
+      <div class="card">
+        <h3>In Progress</h3>
+        <p id="inProgressRequests">0</p>
+      </div>
+
+      <div class="card">
+        <h3>Resolved</h3>
+        <p id="resolvedRequests">0</p>
+      </div>
+    </section>
+
+    <!-- EXPORT BUTTON -->
+    <div class="export-box">
+      <button id="exportCSV" class="export-btn">Export All Requests (CSV)</button>
+    </div>
+
+    <!-- CHARTS -->
+    <section class="charts">
+      <div class="chart-card">
+        <h3>Status Breakdown</h3>
+        <canvas id="statusChart"></canvas>
+      </div>
+
+      <div class="chart-card">
+        <h3>Requests Over Time</h3>
+        <canvas id="timelineChart"></canvas>
+      </div>
+
+      <div class="chart-card">
+        <h3>Category Distribution</h3>
+        <canvas id="categoryChart"></canvas>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="/js/manager.js"></script>
+
+</body>
+</html>
